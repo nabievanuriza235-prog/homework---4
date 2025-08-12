@@ -1,0 +1,24 @@
+body {
+    background-color: rgb(179, 199, 173);
+}
+.class,.class2,.class3,.class4,.class5,.class6 {
+    padding: 10px;
+}
+.Chekbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button {
+    width: 900px;
+    height: 60px;
+    background-color: rgba(8, 43, 239, 0.826);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 10%;
+    color: rgb(223, 249, 19);
+}
+button:hover {
+    background-color: chartreuse;
+}
